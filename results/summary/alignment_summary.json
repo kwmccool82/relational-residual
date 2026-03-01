@@ -1,0 +1,97 @@
+{
+  "datasets": {
+    "aci-bench": {
+      "transcripts": 187,
+      "utterances": 10288,
+      "retained_pct": 22.9,
+      "residual_pct": 55.5,
+      "partial_pct": 21.7,
+      "discarded_pct": 77.1,
+      "taxonomy": {
+        "interaction_dynamics": 4554,
+        "not_applicable": 2437,
+        "social_rapport": 1132,
+        "emotional_expression": 664,
+        "coping_communication": 376,
+        "logistical_administrative": 344,
+        "life_disruption": 254,
+        "identity_life_context": 218,
+        "unresolved_concerns": 167,
+        "people_relationships": 142
+      }
+    },
+    "mts-dialog": {
+      "transcripts": 1200,
+      "utterances": 10641,
+      "retained_pct": 31.1,
+      "residual_pct": 45.0,
+      "partial_pct": 24.0,
+      "discarded_pct": 68.9,
+      "taxonomy": {
+        "interaction_dynamics": 3731,
+        "not_applicable": 3399,
+        "social_rapport": 873,
+        "emotional_expression": 842,
+        "coping_communication": 513,
+        "people_relationships": 362,
+        "identity_life_context": 304,
+        "life_disruption": 235,
+        "logistical_administrative": 230,
+        "unresolved_concerns": 152
+      }
+    },
+    "primock57": {
+      "transcripts": 57,
+      "utterances": 7108,
+      "retained_pct": 25.4,
+      "residual_pct": 64.4,
+      "partial_pct": 10.2,
+      "discarded_pct": 74.6,
+      "taxonomy": {
+        "interaction_dynamics": 3668,
+        "not_applicable": 1835,
+        "social_rapport": 470,
+        "logistical_administrative": 401,
+        "emotional_expression": 316,
+        "life_disruption": 129,
+        "identity_life_context": 117,
+        "coping_communication": 79,
+        "people_relationships": 67,
+        "unresolved_concerns": 26
+      }
+    }
+  },
+  "overall": {
+    "transcripts": 1444,
+    "utterances": 28037,
+    "retained": 7463,
+    "residual": 15066,
+    "partial": 5508,
+    "discarded": 20574,
+    "retained_pct": 26.6,
+    "residual_pct": 53.7,
+    "partial_pct": 19.6,
+    "discarded_pct": 73.4,
+    "per_transcript_discard_mean": 72.3,
+    "per_transcript_discard_median": 77.6,
+    "per_transcript_discard_sd": 27.0,
+    "relational_pct_of_discarded": 94.2
+  },
+  "taxonomy": {
+    "interaction_dynamics": 11953,
+    "not_applicable": 7671,
+    "social_rapport": 2475,
+    "emotional_expression": 1822,
+    "logistical_administrative": 975,
+    "coping_communication": 968,
+    "identity_life_context": 639,
+    "life_disruption": 618,
+    "people_relationships": 571,
+    "unresolved_concerns": 345
+  },
+  "warnings": [],
+  "relational_analysis": {
+    "relational_pct_of_residual": 94.2
+  },
+  "_note": "Corrected 2026-02-28: counts derived from actual alignment classifications, not LLM self-reported summary counts."
+}

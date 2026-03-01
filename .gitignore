@@ -1,0 +1,12 @@
+# Source datasets (must be downloaded separately)
+aci-bench/
+MTS-Dialog/
+primock57/
+
+# Python
+__pycache__/
+*.pyc
+.env*
+
+# OS
+.DS_Store
